@@ -1,0 +1,8 @@
+streamlit>=1.37
+pandas
+plotly
+pypdf
+pyttsx3
+# Optional online extras (the app runs without them)
+google-genai
+gTTS
